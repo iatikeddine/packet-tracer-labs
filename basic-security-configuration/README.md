@@ -1,9 +1,9 @@
 # Lab 01: Basic Device Security Configuration
 
-## 📌 Overview
+## Overview
 This lab focuses on foundational Cisco device security. The goal is to secure privileged EXEC mode access, understand how passwords are stored and encrypted within the configuration, and ensure configurations are saved properly.
 
-## 🎯 Lab Tasks
+## Lab Tasks
 
 1. **Change Hostnames:** Change the hostnames of the router and switch to the appropriate names (`R1`, `SW1`).
 2. **Configure an Unencrypted Password:** Configure an unencrypted enable password of `"Test"` on both devices.

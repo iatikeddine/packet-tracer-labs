@@ -1,9 +1,9 @@
 # Lab 02: Basic Interface Configuration and Connectivity
 
-## 📌 Overview
+## Overview
 This lab focuses on the foundational configuration of router interfaces and end devices to establish basic network connectivity. The goal is to practice assigning IP addresses, enabling interfaces, adding descriptive labels, verifying configurations using `show` commands, and testing end-to-end connectivity between different subnets.
 
-## 🎯 Lab Tasks
+## Lab Tasks
 
 1. **Configure Hostname:** Configure R1's hostname.
 2. **Initial Verification:** Use a `show` command to view a list of R1's interfaces, their IP addresses, status, etc.

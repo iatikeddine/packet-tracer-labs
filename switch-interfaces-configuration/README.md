@@ -1,9 +1,9 @@
 # Lab 03: Basic Switch and Interface Configuration
 
-## 📌 Overview
+## Overview
 This lab focuses on configuring foundational switch settings and managing switch interfaces. The goal is to practice assigning hostnames, configuring IP addressing across a single broadcast domain, manually adjusting interface speed and duplex settings, applying descriptive labels for documentation, and securing unused switch ports by administratively disabling them.
 
-## 🎯 Lab Tasks
+## Lab Tasks
 
 1. **Configure Hostnames:** Configure the hostnames for the router and both switches (R1, SW1, and SW2).
 2. **Configure IP Addressing:** Configure the appropriate IP addresses on R1 and all end devices (PC1, PC2, PC3, PC4) according to the `172.16.0.0/16` network scheme.

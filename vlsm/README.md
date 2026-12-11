@@ -1,9 +1,9 @@
 # Lab 05: VLSM Subnetting and Static Routing
 
-## 📌 Overview
+## Overview
 This lab focuses on Variable Length Subnet Masking (VLSM) and static routing. The goal is to efficiently allocate IP address space from a single `/24` network based on specific host requirements, correctly assign the first and last usable IP addresses to end devices and router interfaces respectively, and establish full connectivity across the topology using static routes.
 
-## 🧮 VLSM Subnetting Breakdown
+## VLSM Subnetting Breakdown
 
 Starting network: `192.168.5.0/24`
 
@@ -24,7 +24,7 @@ To avoid overlapping addresses, subnets must be allocated from largest to smalle
 | **R1-R2 Link** | `/30` | 192.168.5.224 | .225 - .226 | 192.168.5.227 |
 
 
-## 🎯 Lab Tasks
+## Lab Tasks
 
 1. **Interface Configuration:** Configure hostnames and the calculated IP addresses on all router interfaces (R1 and R2). Assign the **last usable address** of the subnet to the router interface.
 2. **End Device Configuration:** Configure the IP addresses on all PCs based on your VLSM scheme. Assign the **first usable address** of the subnet to the PC. Remember to configure the default gateway on each PC (pointing to the router's IP).
